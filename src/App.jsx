@@ -1,13 +1,21 @@
-import NavBar from "./components/NavBar";
-import HeroSection from "./components/HeroSection";
+// Named Import
+import {
+  NavBar,
+  HeroSection,
+  Footer
+} from "./components/WebSection";
+
+// Default Import
+import ArticleSection from "./components/ArticleSection";
 
 function App() {
   return (
-    <section>
+    <div>
       <NavBar />
       <HeroSection />
-      <h1>My First React App on Vite</h1>
-    </section>
+      <ArticleSection />
+      <Footer />
+    </div>
   );
 }
 
